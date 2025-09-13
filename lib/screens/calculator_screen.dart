@@ -106,7 +106,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
 
   Widget _buildButton(String buttonText, {
     Color? textColor = Colors.white,
-    Color? buttonColor = Colors.grey,
+    Color? buttonColor = Colors.black, // Changed to black
     double buttonHeight = 1.0
   }) {
     return Expanded(
@@ -173,9 +173,9 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
             children: <Widget>[
               Row(
                 children: <Widget>[
-                  _buildButton("CLEAR", buttonColor: Colors.redAccent),
-                  _buildButton("X", buttonColor: Colors.blueAccent),
-                  _buildButton("/", buttonColor: Colors.blueAccent),
+                  _buildButton("CLEAR", buttonColor: Colors.black),
+                  _buildButton("X", buttonColor: Colors.black),
+                  _buildButton("/", buttonColor: Colors.black),
                 ],
               ),
               Row(
@@ -183,7 +183,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                   _buildButton("7"),
                   _buildButton("8"),
                   _buildButton("9"),
-                  _buildButton("-", buttonColor: Colors.blueAccent),
+                  _buildButton("-", buttonColor: Colors.black),
                 ],
               ),
               Row(
@@ -191,7 +191,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                   _buildButton("4"),
                   _buildButton("5"),
                   _buildButton("6"),
-                  _buildButton("+", buttonColor: Colors.blueAccent),
+                  _buildButton("+", buttonColor: Colors.black),
                 ],
               ),
               Row(
@@ -199,7 +199,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                   _buildButton("1"),
                   _buildButton("2"),
                   _buildButton("3"),
-                  _buildButton("=", buttonColor: Colors.orangeAccent, buttonHeight: 2.0),
+                  _buildButton("=", buttonColor: Colors.black, buttonHeight: 2.0),
                 ],
               ),
               Row(
